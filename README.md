@@ -1,4 +1,4 @@
-# Unknown Bot
+# SBot
 
 A small Python Discord bot prototype that connects to the Discord Gateway and creates text channels in a configured server.
 
